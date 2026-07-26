@@ -34,27 +34,6 @@ The project is designed using a modular structure with separate header and sourc
 * Read saved alarms
 * Handle invalid input and file errors
 
-# Project Structure
-
-text
-Orbit/
-│
-├── main.cpp
-├── README.md
-│
-├── include/
-│   ├── stopwatch.h
-│   ├── countdown.h
-│   └── alarm.h
-│
-├── src/
-│   ├── stopwatch.cpp
-│   ├── countdown.cpp
-│   └── alarm.cpp
-│
-└── data/
-    └── alarm.txt
-
 # Technologies Used
 
 * C++
