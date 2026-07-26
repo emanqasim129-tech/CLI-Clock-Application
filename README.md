@@ -2,7 +2,7 @@
 
 ## About the Project
 
-"Orbit – CLI Clock Application" is a second semester project developed in "C++" for the "Object-Oriented Programming (OOP)" course. It is a command-line application that combines three useful time management utilities into a single program:
+"CLI Clock Application" is a second semester project developed in "C++" for the "Object-Oriented Programming (OOP)" course. It is a command-line application that combines three useful time management utilities into a single program:
 
 ⏱ Stopwatch
 ⏳ Countdown Timer
